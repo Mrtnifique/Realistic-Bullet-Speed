@@ -1,0 +1,46 @@
+{
+	"tempHash": "008E926CC79B363B",
+	"tbluHash": "004BB81778BA2EE0",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"3d15c918ad42ca14",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_RepositoryId",
+						"value": "370580fc-7fcf-47f8-b994-cebd279f69f9"
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3d15c918ad42ca14",
+				{
+					"SetPropertyValue": {
+						"property_name": "TextureLocked",
+						"value": {
+							"resource": "00850B7305440FCC",
+							"flag": "5F"
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3d15c918ad42ca14",
+				{
+					"SetPropertyValue": {
+						"property_name": "TextureUnlocked",
+						"value": {
+							"resource": "00107BC9FB777A00",
+							"flag": "5F"
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
