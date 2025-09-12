@@ -12,6 +12,147 @@
 					}
 				}
 			]
+		},
+		{
+			"SubEntityOperation": [
+				"b36f5a1a0ea96701",
+				{
+					"SetPropertyValue": {
+						"property_name": "InspectionItemTransform",
+						"value": {
+							"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+							"position": {
+								"x": -0.03500000014901161,
+								"y": -0.009999999776482582,
+								"z": -0.019999999552965164
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b36f5a1a0ea96701",
+				{
+					"SetPropertyValue": {
+						"property_name": "TextureTransform",
+						"value": {
+							"rotation": {
+								"x": -90.0,
+								"y": 0.0,
+								"z": 180.0
+							},
+							"position": {
+								"x": 0.2199999988079071,
+								"y": -0.4399999976158142,
+								"z": 0.0
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b36f5a1a0ea96701",
+				{
+					"SetPropertyValue": {
+						"property_name": "TextureLocked",
+						"value": {
+							"resource": "00F57C8DB218D540",
+							"flag": "5F"
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b36f5a1a0ea96701",
+				{
+					"SetPropertyValue": {
+						"property_name": "TextureUnlocked",
+						"value": {
+							"resource": "00ADBE5E90BC0B33",
+							"flag": "5F"
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b36f5a1a0ea96701",
+				{
+					"SetPropertyValue": {
+						"property_name": "InspectionPivotTransform",
+						"value": {
+							"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+							"position": {
+								"x": -0.1899999976158142,
+								"y": 0.05999999865889549,
+								"z": -1.25
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"2a8e929ed6a46f82",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_vGlobalSize",
+						"value": {
+							"x": 1.5100200176239014,
+							"y": 0.3331809937953949,
+							"z": 0.059737399220466614
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"2a8e929ed6a46f82",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": 0.01976704358638215,
+								"y": 0.0,
+								"z": -0.0
+							},
+							"position": {
+								"x": 0.21103699505329132,
+								"y": -0.0028909998945891857,
+								"z": 0.022109000012278557
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"51c9447ad0ce9784",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -90.0,
+								"y": 0.0,
+								"z": -180.0
+							},
+							"position": { "x": -4.5, "y": 0.0, "z": -10.0 }
+						}
+					}
+				}
+			]
 		}
 	],
 	"patchVersion": 6

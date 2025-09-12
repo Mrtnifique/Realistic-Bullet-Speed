@@ -18,6 +18,24 @@
 				"3d15c918ad42ca14",
 				{
 					"SetPropertyValue": {
+						"property_name": "InspectionItemTransform",
+						"value": {
+							"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+							"position": {
+								"x": 0.014999999664723871,
+								"y": -0.009999999776482582,
+								"z": -0.019999999552965164
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3d15c918ad42ca14",
+				{
+					"SetPropertyValue": {
 						"property_name": "TextureLocked",
 						"value": {
 							"resource": "00850B7305440FCC",
@@ -36,6 +54,79 @@
 						"value": {
 							"resource": "00107BC9FB777A00",
 							"flag": "5F"
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"3d15c918ad42ca14",
+				{
+					"SetPropertyValue": {
+						"property_name": "InspectionPivotTransform",
+						"value": {
+							"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+							"position": {
+								"x": -0.05999999865889549,
+								"y": 0.05999999865889549,
+								"z": -1.0299999713897705
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"859bb2ca15ac4ff4",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_vGlobalSize",
+						"value": {
+							"x": 1.143239974975586,
+							"y": 0.3425939977169037,
+							"z": 0.0457846000790596
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"859bb2ca15ac4ff4",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": 0.01976704358638215,
+								"y": 0.0,
+								"z": -0.0
+							},
+							"position": {
+								"x": 0.030602000653743744,
+								"y": 0.004013000056147575,
+								"z": 0.023252999410033223
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"6e3d5fda3c3e9668",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -90.0,
+								"y": 0.0,
+								"z": -180.0
+							},
+							"position": { "x": -4.5, "y": 0.0, "z": -6.0 }
 						}
 					}
 				}
